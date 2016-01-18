@@ -47,4 +47,4 @@
 47. First-born
 48. Smiley
 49. Courteous
-50. Problem Solver
+50. Salesperson
