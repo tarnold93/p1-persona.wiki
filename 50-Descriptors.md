@@ -8,3 +8,43 @@
 8. Problem Solver
 9. Curious
 10. Navigator
+11. Amusing
+12. Son
+13. Grandson
+14. Hard Working
+15. Shy
+16. Literal
+17. Strong
+18. Pill
+19. Studious
+20. Musical
+21. Teacher
+22. Organized
+23. People Person
+24. Thrifty
+25. Honest
+26. Trustworthy
+27. Gamer
+28. Protective
+29. Cyclist
+30. Nerd
+31. Geek
+32. Comical
+33. Four-eyes
+34. Sunshine
+35. Hungry
+36. Weird
+37. Mechanic
+38. Lively
+39. Goofy
+40. Talented
+41. Tall
+42. Handsome
+43. Smart
+44. Detailed
+45. Enthusiastic
+46. Competitive
+47. First-born
+48. Smiley
+49. Courteous
+50. Problem Solver
